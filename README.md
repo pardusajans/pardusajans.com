@@ -20,6 +20,14 @@ otomatik olarak `https://hermesreklam.com/` adresine yönlendirir.
 
 ## Vercel
 
+- Proje: `pardusajans.com` (GitHub: `pardusajans/pardusajans.com` bağlı)
+- Prod: https://pardusajanscom.vercel.app
+
+> Not: `pardusajans.com` ve `www.pardusajans.com` alan adları şu an
+> `pardusajans-landingpage` projesine bağlı (aktif landing sayfası).
+> Bu yönlendirme sürümü alan adına taşınmak istenirse Vercel panelinden
+> Domains bölümünden proje değiştirilebilir.
+
 Statik site olarak, build adımı gerektirmeden yayınlanır:
 
 ```bash
